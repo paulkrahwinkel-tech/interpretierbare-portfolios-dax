@@ -1,0 +1,253 @@
+{
+  "konfig": "Freq_7d",
+  "ordner": "random_search_output_kappa5bp_freq7",
+  "mache_variante_a": false,
+  "n_trees_geladen": 10000,
+  "nan_drops": {
+    "sharpe_is": 0,
+    "v_end_is": 0,
+    "v_avg_is": 0
+  },
+  "variante_A": null,
+  "variante_B": {
+    "sharpe_is": {
+      "seed": 42,
+      "tree_id": 1900,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.9199803167906347,
+        "cagr_is": 0.1388846598094493,
+        "vol_is": 0.1543599436309836,
+        "maxdd_is": -0.1931801102213871,
+        "v_end_is": 3.5720600935478046,
+        "v_avg_is": 2.0535712573312144
+      },
+      "tree": {
+        "feature": "volatilitaet_20d",
+        "schwelle": 0.0919504156320772,
+        "links": {
+          "feature": "sektor_dispersion_20d",
+          "schwelle": 0.0662976279276168,
+          "links": {
+            "aktion": 6
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        },
+        "rechts": {
+          "feature": "momentum_10d",
+          "schwelle": -0.03038594130385,
+          "links": {
+            "aktion": 5
+          },
+          "rechts": {
+            "aktion": 4
+          }
+        }
+      }
+    },
+    "v_end_is": {
+      "seed": 7,
+      "tree_id": 25,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.814421647224154,
+        "cagr_is": 0.1414307532192613,
+        "vol_is": 0.1830694609842756,
+        "maxdd_is": -0.2921405753369456,
+        "v_end_is": 3.651010204522642,
+        "v_avg_is": 2.140384622188323
+      },
+      "tree": {
+        "feature": "drawdown",
+        "schwelle": -0.1573373741430323,
+        "links": {
+          "feature": "momentum_5d",
+          "schwelle": 0.0139643974513292,
+          "links": {
+            "aktion": 2
+          },
+          "rechts": {
+            "aktion": 7
+          }
+        },
+        "rechts": {
+          "feature": "volatilitaet_20d",
+          "schwelle": 0.193097044532147,
+          "links": {
+            "aktion": 1
+          },
+          "rechts": {
+            "aktion": 5
+          }
+        }
+      }
+    },
+    "v_avg_is": {
+      "seed": 42,
+      "tree_id": 1111,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.788685971935529,
+        "cagr_is": 0.1319932460808408,
+        "vol_is": 0.177144290857413,
+        "maxdd_is": -0.2378140354784723,
+        "v_end_is": 3.365999585030612,
+        "v_avg_is": 2.1476529750399975
+      },
+      "tree": {
+        "feature": "momentum_5d",
+        "schwelle": 0.0173960900917094,
+        "links": {
+          "feature": "drawdown",
+          "schwelle": -0.1492900828069998,
+          "links": {
+            "aktion": 2
+          },
+          "rechts": {
+            "aktion": 5
+          }
+        },
+        "rechts": {
+          "feature": "drawdown",
+          "schwelle": -0.0740775577157008,
+          "links": {
+            "aktion": 1
+          },
+          "rechts": {
+            "aktion": 4
+          }
+        }
+      }
+    }
+  },
+  "unique_trees_fuer_oos": [
+    {
+      "key": "Freq_7d__seed42__tree1900",
+      "konfig": "Freq_7d",
+      "seed": 42,
+      "tree_id": 1900,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.9199803167906347,
+        "cagr_is": 0.1388846598094493,
+        "vol_is": 0.1543599436309836,
+        "maxdd_is": -0.1931801102213871,
+        "v_end_is": 3.5720600935478046,
+        "v_avg_is": 2.0535712573312144
+      },
+      "tree": {
+        "feature": "volatilitaet_20d",
+        "schwelle": 0.0919504156320772,
+        "links": {
+          "feature": "sektor_dispersion_20d",
+          "schwelle": 0.0662976279276168,
+          "links": {
+            "aktion": 6
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        },
+        "rechts": {
+          "feature": "momentum_10d",
+          "schwelle": -0.03038594130385,
+          "links": {
+            "aktion": 5
+          },
+          "rechts": {
+            "aktion": 4
+          }
+        }
+      },
+      "vorkommen": [
+        "B_sharpe_is"
+      ]
+    },
+    {
+      "key": "Freq_7d__seed7__tree25",
+      "konfig": "Freq_7d",
+      "seed": 7,
+      "tree_id": 25,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.814421647224154,
+        "cagr_is": 0.1414307532192613,
+        "vol_is": 0.1830694609842756,
+        "maxdd_is": -0.2921405753369456,
+        "v_end_is": 3.651010204522642,
+        "v_avg_is": 2.140384622188323
+      },
+      "tree": {
+        "feature": "drawdown",
+        "schwelle": -0.1573373741430323,
+        "links": {
+          "feature": "momentum_5d",
+          "schwelle": 0.0139643974513292,
+          "links": {
+            "aktion": 2
+          },
+          "rechts": {
+            "aktion": 7
+          }
+        },
+        "rechts": {
+          "feature": "volatilitaet_20d",
+          "schwelle": 0.193097044532147,
+          "links": {
+            "aktion": 1
+          },
+          "rechts": {
+            "aktion": 5
+          }
+        }
+      },
+      "vorkommen": [
+        "B_v_end_is"
+      ]
+    },
+    {
+      "key": "Freq_7d__seed42__tree1111",
+      "konfig": "Freq_7d",
+      "seed": 42,
+      "tree_id": 1111,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.788685971935529,
+        "cagr_is": 0.1319932460808408,
+        "vol_is": 0.177144290857413,
+        "maxdd_is": -0.2378140354784723,
+        "v_end_is": 3.365999585030612,
+        "v_avg_is": 2.1476529750399975
+      },
+      "tree": {
+        "feature": "momentum_5d",
+        "schwelle": 0.0173960900917094,
+        "links": {
+          "feature": "drawdown",
+          "schwelle": -0.1492900828069998,
+          "links": {
+            "aktion": 2
+          },
+          "rechts": {
+            "aktion": 5
+          }
+        },
+        "rechts": {
+          "feature": "drawdown",
+          "schwelle": -0.0740775577157008,
+          "links": {
+            "aktion": 1
+          },
+          "rechts": {
+            "aktion": 4
+          }
+        }
+      },
+      "vorkommen": [
+        "B_v_avg_is"
+      ]
+    }
+  ]
+}

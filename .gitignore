@@ -1,0 +1,44 @@
+# =====================================================================
+# .gitignore -- Sicherheitsnetz fuer das oeffentliche Repository
+# Schuetzt vor versehentlichem Committen von Daten, die nicht ins
+# Repo gehoeren (Lizenz, interne Dateien, regenerierbare Outputs).
+# =====================================================================
+
+# --- macOS / IDE ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Python ---
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# --- Urheberrechtlich geschuetzte oder interne Dateien ---
+# (duerfen unter keinen Umstaenden ins oeffentliche Repo)
+*.pdf
+*.docx
+_dokumentation/
+_archiv/
+_backup*/
+*.zip
+
+# --- Yahoo-Rohdaten und daraus abgeleitete Feature-CSVs (Lizenz) ---
+# Entstehen neu, wenn Schicht 1 ausgefuehrt wird.
+dax_kurse.csv
+dax_renditen.csv
+portfolio_features.csv
+aktien_momentum_5d.csv
+aktien_momentum_20d.csv
+aktien_volatilitaet_20d.csv
+sektor_renditen.csv
+icb_zuordnung.csv
+
+# --- Regenerierbare Outputs ---
+random_search_output*/
+_plots/
+_tabellen/
+*.png
+
+# Hinweis: sieger_output/ wird BEWUSST versioniert (Ergebnisdaten der Arbeit).

@@ -1,0 +1,512 @@
+{
+  "n_total_unique": 12,
+  "trees": [
+    {
+      "key": "TC_0bp__seed7__tree191",
+      "konfig": "TC_0bp",
+      "seed": 7,
+      "tree_id": 191,
+      "n_aktionen_used": 2,
+      "metriken_is": {
+        "sharpe_is": 0.954763951790578,
+        "cagr_is": 0.1490111529447157,
+        "vol_is": 0.1587318545212455,
+        "maxdd_is": -0.226537062364485,
+        "v_end_is": 3.895428167685709,
+        "v_avg_is": 2.1728768116837736
+      },
+      "tree": {
+        "feature": "momentum_20d",
+        "schwelle": -0.0577132656193374,
+        "links": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0124757238676685,
+          "links": {
+            "aktion": 4
+          },
+          "rechts": {
+            "aktion": 7
+          }
+        },
+        "rechts": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0662150804488745,
+          "links": {
+            "aktion": 3
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        }
+      },
+      "vorkommen": [
+        "B_sharpe_is"
+      ]
+    },
+    {
+      "key": "TC_0bp__seed555__tree1537",
+      "konfig": "TC_0bp",
+      "seed": 555,
+      "tree_id": 1537,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.8609075664603522,
+        "cagr_is": 0.1498268501366497,
+        "vol_is": 0.1813440245020038,
+        "maxdd_is": -0.2822168676411487,
+        "v_end_is": 3.9225852990797545,
+        "v_avg_is": 2.1977600268667303
+      },
+      "tree": {
+        "feature": "momentum_10d",
+        "schwelle": -0.0505340794758608,
+        "links": {
+          "feature": "volatilitaet_20d",
+          "schwelle": 0.1021983564895332,
+          "links": {
+            "aktion": 3
+          },
+          "rechts": {
+            "aktion": 7
+          }
+        },
+        "rechts": {
+          "feature": "drawdown",
+          "schwelle": -0.0729430957885589,
+          "links": {
+            "aktion": 4
+          },
+          "rechts": {
+            "aktion": 5
+          }
+        }
+      },
+      "vorkommen": [
+        "B_v_end_is"
+      ]
+    },
+    {
+      "key": "TC_0bp__seed42__tree736",
+      "konfig": "TC_0bp",
+      "seed": 42,
+      "tree_id": 736,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.9039959233917964,
+        "cagr_is": 0.1477579293872539,
+        "vol_is": 0.1681427797459611,
+        "maxdd_is": -0.2512058473435589,
+        "v_end_is": 3.85403322773842,
+        "v_avg_is": 2.3567964823993943
+      },
+      "tree": {
+        "feature": "volatilitaet_20d",
+        "schwelle": 0.1429132935784523,
+        "links": {
+          "feature": "markt_regime",
+          "schwelle": 0.9404667967336274,
+          "links": {
+            "aktion": 7
+          },
+          "rechts": {
+            "aktion": 5
+          }
+        },
+        "rechts": {
+          "feature": "volatilitaet_20d",
+          "schwelle": 0.1715592884745141,
+          "links": {
+            "aktion": 1
+          },
+          "rechts": {
+            "aktion": 4
+          }
+        }
+      },
+      "vorkommen": [
+        "B_v_avg_is"
+      ]
+    },
+    {
+      "key": "TC_5bp__seed7__tree191",
+      "konfig": "TC_5bp",
+      "seed": 7,
+      "tree_id": 191,
+      "n_aktionen_used": 2,
+      "metriken_is": {
+        "sharpe_is": 0.9543484384281375,
+        "cagr_is": 0.1489388348958416,
+        "vol_is": 0.1587356213351903,
+        "maxdd_is": -0.2266255940396266,
+        "v_end_is": 3.8930286379363537,
+        "v_avg_is": 2.1719621876401027
+      },
+      "tree": {
+        "feature": "momentum_20d",
+        "schwelle": -0.0577132656193374,
+        "links": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0124757238676685,
+          "links": {
+            "aktion": 4
+          },
+          "rechts": {
+            "aktion": 7
+          }
+        },
+        "rechts": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0662150804488745,
+          "links": {
+            "aktion": 3
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        }
+      },
+      "vorkommen": [
+        "B_sharpe_is",
+        "B_v_end_is"
+      ]
+    },
+    {
+      "key": "TC_5bp__seed42__tree736",
+      "konfig": "TC_5bp",
+      "seed": 42,
+      "tree_id": 736,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.8955090536158217,
+        "cagr_is": 0.1461255795762406,
+        "vol_is": 0.1681470144314795,
+        "maxdd_is": -0.2523896304663909,
+        "v_end_is": 3.800707838382519,
+        "v_avg_is": 2.3372986419426405
+      },
+      "tree": {
+        "feature": "volatilitaet_20d",
+        "schwelle": 0.1429132935784523,
+        "links": {
+          "feature": "markt_regime",
+          "schwelle": 0.9404667967336274,
+          "links": {
+            "aktion": 7
+          },
+          "rechts": {
+            "aktion": 5
+          }
+        },
+        "rechts": {
+          "feature": "volatilitaet_20d",
+          "schwelle": 0.1715592884745141,
+          "links": {
+            "aktion": 1
+          },
+          "rechts": {
+            "aktion": 4
+          }
+        }
+      },
+      "vorkommen": [
+        "B_v_avg_is"
+      ]
+    },
+    {
+      "key": "TC_100bp__seed7__tree191",
+      "konfig": "TC_100bp",
+      "seed": 7,
+      "tree_id": 191,
+      "n_aktionen_used": 2,
+      "metriken_is": {
+        "sharpe_is": 0.946452471359859,
+        "cagr_is": 0.1475654949705716,
+        "vol_is": 0.1588080227736553,
+        "maxdd_is": -0.2283059011543773,
+        "v_end_is": 3.8477120715214697,
+        "v_avg_is": 2.1546667802047277
+      },
+      "tree": {
+        "feature": "momentum_20d",
+        "schwelle": -0.0577132656193374,
+        "links": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0124757238676685,
+          "links": {
+            "aktion": 4
+          },
+          "rechts": {
+            "aktion": 7
+          }
+        },
+        "rechts": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0662150804488745,
+          "links": {
+            "aktion": 3
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        }
+      },
+      "vorkommen": [
+        "B_sharpe_is",
+        "B_v_end_is",
+        "B_v_avg_is"
+      ]
+    },
+    {
+      "key": "Freq_7d__seed42__tree1900",
+      "konfig": "Freq_7d",
+      "seed": 42,
+      "tree_id": 1900,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.9199803167906347,
+        "cagr_is": 0.1388846598094493,
+        "vol_is": 0.1543599436309836,
+        "maxdd_is": -0.1931801102213871,
+        "v_end_is": 3.5720600935478046,
+        "v_avg_is": 2.0535712573312144
+      },
+      "tree": {
+        "feature": "volatilitaet_20d",
+        "schwelle": 0.0919504156320772,
+        "links": {
+          "feature": "sektor_dispersion_20d",
+          "schwelle": 0.0662976279276168,
+          "links": {
+            "aktion": 6
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        },
+        "rechts": {
+          "feature": "momentum_10d",
+          "schwelle": -0.03038594130385,
+          "links": {
+            "aktion": 5
+          },
+          "rechts": {
+            "aktion": 4
+          }
+        }
+      },
+      "vorkommen": [
+        "B_sharpe_is"
+      ]
+    },
+    {
+      "key": "Freq_7d__seed7__tree25",
+      "konfig": "Freq_7d",
+      "seed": 7,
+      "tree_id": 25,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.814421647224154,
+        "cagr_is": 0.1414307532192613,
+        "vol_is": 0.1830694609842756,
+        "maxdd_is": -0.2921405753369456,
+        "v_end_is": 3.651010204522642,
+        "v_avg_is": 2.140384622188323
+      },
+      "tree": {
+        "feature": "drawdown",
+        "schwelle": -0.1573373741430323,
+        "links": {
+          "feature": "momentum_5d",
+          "schwelle": 0.0139643974513292,
+          "links": {
+            "aktion": 2
+          },
+          "rechts": {
+            "aktion": 7
+          }
+        },
+        "rechts": {
+          "feature": "volatilitaet_20d",
+          "schwelle": 0.193097044532147,
+          "links": {
+            "aktion": 1
+          },
+          "rechts": {
+            "aktion": 5
+          }
+        }
+      },
+      "vorkommen": [
+        "B_v_end_is"
+      ]
+    },
+    {
+      "key": "Freq_7d__seed42__tree1111",
+      "konfig": "Freq_7d",
+      "seed": 42,
+      "tree_id": 1111,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.788685971935529,
+        "cagr_is": 0.1319932460808408,
+        "vol_is": 0.177144290857413,
+        "maxdd_is": -0.2378140354784723,
+        "v_end_is": 3.365999585030612,
+        "v_avg_is": 2.1476529750399975
+      },
+      "tree": {
+        "feature": "momentum_5d",
+        "schwelle": 0.0173960900917094,
+        "links": {
+          "feature": "drawdown",
+          "schwelle": -0.1492900828069998,
+          "links": {
+            "aktion": 2
+          },
+          "rechts": {
+            "aktion": 5
+          }
+        },
+        "rechts": {
+          "feature": "drawdown",
+          "schwelle": -0.0740775577157008,
+          "links": {
+            "aktion": 1
+          },
+          "rechts": {
+            "aktion": 4
+          }
+        }
+      },
+      "vorkommen": [
+        "B_v_avg_is"
+      ]
+    },
+    {
+      "key": "Freq_30d__seed42__tree1939",
+      "konfig": "Freq_30d",
+      "seed": 42,
+      "tree_id": 1939,
+      "n_aktionen_used": 3,
+      "metriken_is": {
+        "sharpe_is": 0.8310162847615391,
+        "cagr_is": 0.130221754152688,
+        "vol_is": 0.1634234934796413,
+        "maxdd_is": -0.2446165208647993,
+        "v_end_is": 3.3147850818749625,
+        "v_avg_is": 2.0431477148121107
+      },
+      "tree": {
+        "feature": "volatilitaet_20d",
+        "schwelle": 0.240568595213724,
+        "links": {
+          "feature": "volatilitaet_20d",
+          "schwelle": 0.3184032863823726,
+          "links": {
+            "aktion": 4
+          },
+          "rechts": {
+            "aktion": 2
+          }
+        },
+        "rechts": {
+          "feature": "drawdown",
+          "schwelle": -0.1184692756306121,
+          "links": {
+            "aktion": 7
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        }
+      },
+      "vorkommen": [
+        "B_sharpe_is"
+      ]
+    },
+    {
+      "key": "Freq_30d__seed2024__tree1335",
+      "konfig": "Freq_30d",
+      "seed": 2024,
+      "tree_id": 1335,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.8249777744587314,
+        "cagr_is": 0.1321595527096131,
+        "vol_is": 0.1675223353842241,
+        "maxdd_is": -0.2528155150194894,
+        "v_end_is": 3.3708438603447517,
+        "v_avg_is": 2.072844681724956
+      },
+      "tree": {
+        "feature": "momentum_5d",
+        "schwelle": -0.0293440859785582,
+        "links": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0053818227069904,
+          "links": {
+            "aktion": 7
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        },
+        "rechts": {
+          "feature": "markt_regime",
+          "schwelle": 1.0296446530358565,
+          "links": {
+            "aktion": 4
+          },
+          "rechts": {
+            "aktion": 6
+          }
+        }
+      },
+      "vorkommen": [
+        "B_v_end_is"
+      ]
+    },
+    {
+      "key": "Freq_30d__seed2024__tree1224",
+      "konfig": "Freq_30d",
+      "seed": 2024,
+      "tree_id": 1224,
+      "n_aktionen_used": 4,
+      "metriken_is": {
+        "sharpe_is": 0.8020056548126071,
+        "cagr_is": 0.1295469332477032,
+        "vol_is": 0.1699516626133696,
+        "maxdd_is": -0.2527475543552184,
+        "v_end_is": 3.295460525976926,
+        "v_avg_is": 2.091366807962176
+      },
+      "tree": {
+        "feature": "volatilitaet_20d",
+        "schwelle": 0.2392154483556833,
+        "links": {
+          "feature": "momentum_10d",
+          "schwelle": 0.0241670618956438,
+          "links": {
+            "aktion": 4
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        },
+        "rechts": {
+          "feature": "momentum_5d",
+          "schwelle": 0.0147506766813917,
+          "links": {
+            "aktion": 7
+          },
+          "rechts": {
+            "aktion": 3
+          }
+        }
+      },
+      "vorkommen": [
+        "B_v_avg_is"
+      ]
+    }
+  ]
+}

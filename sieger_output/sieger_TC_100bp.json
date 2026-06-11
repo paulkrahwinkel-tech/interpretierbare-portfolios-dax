@@ -1,0 +1,171 @@
+{
+  "konfig": "TC_100bp",
+  "ordner": "random_search_output_kappa100bp_freq1",
+  "mache_variante_a": false,
+  "n_trees_geladen": 10000,
+  "nan_drops": {
+    "sharpe_is": 0,
+    "v_end_is": 0,
+    "v_avg_is": 0
+  },
+  "variante_A": null,
+  "variante_B": {
+    "sharpe_is": {
+      "seed": 7,
+      "tree_id": 191,
+      "n_aktionen_used": 2,
+      "metriken_is": {
+        "sharpe_is": 0.946452471359859,
+        "cagr_is": 0.1475654949705716,
+        "vol_is": 0.1588080227736553,
+        "maxdd_is": -0.2283059011543773,
+        "v_end_is": 3.8477120715214697,
+        "v_avg_is": 2.1546667802047277
+      },
+      "tree": {
+        "feature": "momentum_20d",
+        "schwelle": -0.0577132656193374,
+        "links": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0124757238676685,
+          "links": {
+            "aktion": 4
+          },
+          "rechts": {
+            "aktion": 7
+          }
+        },
+        "rechts": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0662150804488745,
+          "links": {
+            "aktion": 3
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        }
+      }
+    },
+    "v_end_is": {
+      "seed": 7,
+      "tree_id": 191,
+      "n_aktionen_used": 2,
+      "metriken_is": {
+        "sharpe_is": 0.946452471359859,
+        "cagr_is": 0.1475654949705716,
+        "vol_is": 0.1588080227736553,
+        "maxdd_is": -0.2283059011543773,
+        "v_end_is": 3.8477120715214697,
+        "v_avg_is": 2.1546667802047277
+      },
+      "tree": {
+        "feature": "momentum_20d",
+        "schwelle": -0.0577132656193374,
+        "links": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0124757238676685,
+          "links": {
+            "aktion": 4
+          },
+          "rechts": {
+            "aktion": 7
+          }
+        },
+        "rechts": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0662150804488745,
+          "links": {
+            "aktion": 3
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        }
+      }
+    },
+    "v_avg_is": {
+      "seed": 7,
+      "tree_id": 191,
+      "n_aktionen_used": 2,
+      "metriken_is": {
+        "sharpe_is": 0.946452471359859,
+        "cagr_is": 0.1475654949705716,
+        "vol_is": 0.1588080227736553,
+        "maxdd_is": -0.2283059011543773,
+        "v_end_is": 3.8477120715214697,
+        "v_avg_is": 2.1546667802047277
+      },
+      "tree": {
+        "feature": "momentum_20d",
+        "schwelle": -0.0577132656193374,
+        "links": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0124757238676685,
+          "links": {
+            "aktion": 4
+          },
+          "rechts": {
+            "aktion": 7
+          }
+        },
+        "rechts": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0662150804488745,
+          "links": {
+            "aktion": 3
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        }
+      }
+    }
+  },
+  "unique_trees_fuer_oos": [
+    {
+      "key": "TC_100bp__seed7__tree191",
+      "konfig": "TC_100bp",
+      "seed": 7,
+      "tree_id": 191,
+      "n_aktionen_used": 2,
+      "metriken_is": {
+        "sharpe_is": 0.946452471359859,
+        "cagr_is": 0.1475654949705716,
+        "vol_is": 0.1588080227736553,
+        "maxdd_is": -0.2283059011543773,
+        "v_end_is": 3.8477120715214697,
+        "v_avg_is": 2.1546667802047277
+      },
+      "tree": {
+        "feature": "momentum_20d",
+        "schwelle": -0.0577132656193374,
+        "links": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0124757238676685,
+          "links": {
+            "aktion": 4
+          },
+          "rechts": {
+            "aktion": 7
+          }
+        },
+        "rechts": {
+          "feature": "momentum_20d",
+          "schwelle": -0.0662150804488745,
+          "links": {
+            "aktion": 3
+          },
+          "rechts": {
+            "aktion": 1
+          }
+        }
+      },
+      "vorkommen": [
+        "B_sharpe_is",
+        "B_v_end_is",
+        "B_v_avg_is"
+      ]
+    }
+  ]
+}
